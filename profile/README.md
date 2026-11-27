@@ -1,60 +1,47 @@
 <h1 align="center"><img src="assets/rendered/pew-illustrated-horizontal.png" width="720" alt="Pale Ember Works"></h1>
 
-<p align="center">
-  Small independent team. We make games about quiet dread, scarce warmth and a world that cannot be trusted.
-</p>
-
----
+<p align="center">We're a small independent studio working on <i>Echoes of the Ashcamp</i>.</p>
 
 ## Echoes of the Ashcamp
 
-*A narrative-driven hardcore survival game with roguelike elements and RPG progression.*
+You play an archivist from a small-town library. An ancient force called the Rift has risen from beneath the earth, and the things people fear or dream about can now take physical form. Between expeditions you live in a camp built around ash fires. To find out what happened, you have to leave the warmth of the camp behind.
 
-The world is broken. An ancient force, the **Rift**, has escaped from beneath the earth and turns fears and dreams into reality. You play an archivist from a small town library. You survive in a camp built around ash fires, and you leave it on dangerous expeditions to learn what happened.
+There's no map of the whole world. You navigate by the notes you keep in your diary. When a familiar place looks nothing like your description, you have a difficult call to make: the Rift can change the landscape, but it can also change what you remember. You still need to find your way home.
 
-You keep a diary. Everything you know about the world is in it. But the Rift bends reality, and it bends memory too. Sometimes the world has changed. Sometimes your notes are wrong. You have to decide which.
+### Expeditions
 
-### What makes it different
+- We draw each location by hand rather than generating a new world for every run.
+- Before you leave camp, you decide what you can afford to carry. Out in the cold, you have to keep track of hunger, sleep and sanity as well as the weight of your pack.
+- Combat is card-based. Your equipment and the preparations you make at camp determine which cards you have in hand.
 
-- **The diary is your map.** There is no full map of the world. You travel by your own notes, and some of them lie.
-- **Fixed, hand-made world.** No procedural generation. Every place is a real illustration, not a tile.
-- **Survival with weight.** Hunger, sleep, sanity and the weight of what you carry all matter.
-- **Card-based combat.** Your hand depends on what you carry and how you prepared.
-- **Warm against cold.** The camp is alive and warm. The world outside is cold and wrong.
+### Development
 
-### Status
-
-In pre-production. We are building the foundation and the first playable loop.
+We're in pre-production, working on the first expedition you can play from start to finish.
 
 | | |
 |---|---|
-| **Genre** | Hardcore survival, roguelike elements, RPG |
-| **Engine** | Godot 4 (C#) |
-| **Art** | 2D pixel art |
-| **Platform** | PC first |
+| Genre | Story-driven hardcore survival with roguelike elements and RPG progression |
+| Engine | Godot 4 (C#) |
+| Art | 2D pixel art |
+| Platform | PC first |
 
-### Contact
-
-For now, email only: [luckyrusdev@gmail.com](mailto:luckyrusdev@gmail.com)
-
-<!-- ### Follow the game
-- Website: https://...
-- Steam: https://...
-- Devlog: https://...
-- Discord: https://...
--->
+Email: [luckyrusdev@gmail.com](mailto:luckyrusdev@gmail.com)
 
 ---
 
-## О нас по-русски
+## Об игре
 
-Мы небольшая независимая команда. Делаем игры о тихой тревоге, редком тепле и мире, которому нельзя доверять.
+Мы — Pale Ember Works, небольшая независимая студия. Сейчас делаем *Echoes of the Ashcamp* («Отголоски Пепельного лагеря») — сюжетную игру о выживании с элементами рогалика и прокачкой персонажа.
 
-**Echoes of the Ashcamp** это hardcore-выживание с элементами roguelike и RPG, в основе которого сюжет. Древняя сила, Разлом, вырвалась наружу и искажает реальность. Вы играете за архивариуса, который выживает в Пепельном лагере и уходит в опасные вылазки.
+Вы играете за архивариуса из библиотеки небольшого города. Из-под земли вырвалась древняя сила — Разлом. С тех пор за пределами лагеря можно встретить то, что раньше привиделось бы разве что во сне. Между вылазками вы живёте у костров в Пепельном лагере, а в экспедициях пытаетесь разобраться, что случилось.
 
-Главная особенность в том, что весь ваш опыт хранится в дневнике, а Разлом искажает и мир, и память. Иногда изменился мир, а иногда ошибся дневник. Это вам решать.
+Общей карты нет, поэтому дорогу вы записываете в дневник. На обратном пути знакомое место может выглядеть совсем не так, как вы его описали. Разлом меняет и местность, и воспоминания, так что приходится решать, чему верить: записи или тому, что видите перед собой.
 
-Игра на этапе предпродакшна. Связаться с нами: luckyrusdev@gmail.com.
+Все локации мы рисуем вручную. Перед выходом нужно решить, какие вещи стоит тащить с собой: от снаряжения зависит и вес рюкзака, и набор карт в бою. В дороге придётся искать время на еду и сон и следить за рассудком.
+
+Игра пока в препродакшне. Собираем первую вылазку, которую можно будет пройти целиком, от сборов в лагере до возвращения к костру.
+
+Написать нам: [luckyrusdev@gmail.com](mailto:luckyrusdev@gmail.com).
 
 ---
 
