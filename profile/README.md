@@ -1,5 +1,4 @@
-
-<h1 align="center">Pale Ember Works</h1>
+<h1 align="center"><img src="assets/rendered/pew-illustrated-horizontal.png" width="720" alt="Pale Ember Works"></h1>
 
 <p align="center">
   Small independent team. We make games about quiet dread, scarce warmth and a world that cannot be trusted.
@@ -59,4 +58,7 @@ For now, email only: [luckyrusdev@gmail.com](mailto:luckyrusdev@gmail.com)
 
 ---
 
-<p align="center"><sub>© Pale Ember Works. All rights reserved.</sub></p>
+<p align="center">
+  <img src="assets/rendered/pew-illustrated-avatar.png" width="96" height="96" alt="Эмблема студии: костёр на расколотом камне"><br>
+  <sub>© Pale Ember Works. All rights reserved.</sub>
+</p>
